@@ -19,6 +19,7 @@ public class Expense {
 
 private String title;
 private String category;
+@Column()
 private Double amount;
 private LocalDate expenseDate;
 
